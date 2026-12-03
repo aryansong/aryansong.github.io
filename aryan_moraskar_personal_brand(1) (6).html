@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Official personal website of Aryan Moraskar — aspiring singer, guitarist and content creator.">
+  <meta name="robots" content="index,follow">
+  <title>Aryan Moraskar | Singer, Guitarist & Content Creator</title>
+  <style>
+    :root{--bg:#090909;--panel:#141414;--gold:#d8b45a;--text:#f5f1e8;--muted:#b8b2a5}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+    a{color:var(--gold);text-decoration:none}.wrap{width:min(1080px,90%);margin:auto}
+    header{position:sticky;top:0;background:#090909ed;border-bottom:1px solid #332b19;backdrop-filter:blur(10px);z-index:5}
+    nav{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:16px 0;flex-wrap:wrap}
+    .brand{font-weight:800;letter-spacing:2px;color:var(--gold)}.links{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}
+    .hero{min-height:78vh;display:grid;align-content:center;padding:80px 0;background:radial-gradient(ellipse at 80% 30%,#4a391a55,transparent 45%)}
+    .eyebrow{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font-size:12px}
+    h1{font-size:clamp(42px,8vw,88px);line-height:1.03;letter-spacing:2px;margin:15px 0}
+    h2{font-size:clamp(28px,4vw,42px);margin:0 0 18px;color:var(--gold)}
+    .lead{font-size:clamp(18px,2.5vw,23px);color:var(--muted);max-width:650px}
+    .btn{display:inline-block;border:1px solid var(--gold);padding:11px 20px;border-radius:3px;margin:14px 10px 0 0;font-weight:bold}
+    section{padding:72px 0;border-top:1px solid #282318}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .card{background:var(--panel);border:1px solid #302817;padding:22px;border-radius:8px}.card h3{color:var(--gold);margin-top:0}
+    p{color:var(--muted)}footer{padding:30px 0;text-align:center;border-top:1px solid #332b19;color:var(--muted);font-size:14px}
+    @media(max-width:560px){.links{gap:12px}.hero{min-height:68vh}section{padding:54px 0}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#home">ARYAN MORASKAR</a><div class="links"><a href="#about">About</a><a href="#music">Music</a><a href="#content">Content</a><a href="#connect">Connect</a></div></nav></div></header>
+<main>
+  <section class="hero" id="home"><div class="wrap"><div class="eyebrow">Singer · Guitarist · Content Creator</div><h1>ARYAN<br>MORASKAR</h1><p class="lead">Music. Creativity. Ambition.</p><p>Welcome to my creative space — a place for music, learning and new ideas.</p><a class="btn" href="#music">Explore my music</a><a class="btn" href="#about">About me</a></div></section>
+  <section id="about"><div class="wrap"><h2>About Me</h2><p>I’m Aryan Moraskar, an aspiring singer, guitarist and content creator. Music is more than a hobby to me; it is a way to express creativity and emotions. I enjoy singing, learning guitar, exploring new ideas and creating content. I believe in learning every day, improving my skills and building something meaningful through passion and consistency.</p><p>This is my journey — and this is just the beginning.</p></div></section>
+  <section id="music"><div class="wrap"><h2>Music</h2><div class="grid"><article class="card"><h3>Singing</h3><p>Sharing covers, practice sessions and musical moments.</p></article><article class="card"><h3>Guitar</h3><p>Learning, practising and growing one chord at a time.</p></article><article class="card"><h3>Original Work</h3><p>A space for original songs and creative projects. More coming soon.</p></article></div></div></section>
+  <section id="content"><div class="wrap"><h2>Content</h2><p>Music reels, creative videos and behind-the-scenes moments from my journey.</p></div></section>
+  <section id="connect"><div class="wrap"><h2>Connect</h2><p>Follow my journey and stay tuned for new music and content.</p><a class="btn" href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a><a class="btn" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a><p><small>Tip: Replace these links with your own public profile URLs before publishing.</small></p></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Aryan Moraskar · Music. Creativity. Ambition.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
